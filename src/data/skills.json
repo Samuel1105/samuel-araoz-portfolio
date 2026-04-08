@@ -1,0 +1,30 @@
+[
+  {
+    "category": "Frontend",
+    "items": ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "Zustand", "React Hook Form", "HTML5/CSS3"]
+  },
+  {
+    "category": "Backend",
+    "items": ["Python", "C#", "Node.js", "ASP.NET Web API", "PHP", "FastAPI", "REST APIs", "Webhooks"]
+  },
+  {
+    "category": "Bases de Datos",
+    "items": ["PostgreSQL", "SQL Avanzado", "pgAdmin4", "Migración de Datos", "Scripts ETL"]
+  },
+  {
+    "category": "DevOps / Servidores",
+    "items": ["Linux / Ubuntu", "VPS", "Nginx", "SSL/TLS", "SSH Hardening", "UFW", "Fail2Ban", "Docker", "systemd"]
+  },
+  {
+    "category": "Automatización",
+    "items": ["n8n", "WhatsApp Business API", "Telegram Bot API", "Google Calendar API"]
+  },
+  {
+    "category": "ERP / Odoo",
+    "items": ["Odoo 15 · 17 · 18", "Módulos Personalizados", "SIAT (Bolivia)", "SUNAT (Perú)", "AFIP (Argentina)", "Mapbox", "Odoo.sh"]
+  },
+  {
+    "category": "IA / ML",
+    "items": ["YOLOv7", "TensorFlow", "Integración LLMs", "Visión Artificial"]
+  }
+]

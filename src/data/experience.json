@@ -1,0 +1,45 @@
+[
+  {
+    "id": "bizora",
+    "role": "Full Stack Dev Odoo · Scrum Master",
+    "company": "Bizora",
+    "location": "Cochabamba, Bolivia",
+    "period": "Mar 2025 – Actualidad",
+    "current": true,
+    "bullets": [
+      "Personalización de módulos Odoo 15, 17 y 18 para diversas industrias de Latinoamérica",
+      "Despliegue de instancias Odoo en VPS Ubuntu con Nginx como reverse proxy y SSL/TLS",
+      "Automatización de mensajería con n8n y WhatsApp Business API mediante webhooks",
+      "Desarrollo de módulos contables bimonetarios y facturación electrónica para Perú y Uruguay",
+      "Integración de geolocalización con Mapbox para módulos de logística, rutas y vendedores"
+    ]
+  },
+  {
+    "id": "goit",
+    "role": "Full Stack Developer",
+    "company": "Goit Solutions",
+    "location": "Cochabamba, Bolivia",
+    "period": "Mar 2025 – Jul 2025",
+    "current": false,
+    "bullets": [
+      "Módulo de encuestas de retroalimentación en EspoCRM, activado automáticamente al cerrar casos",
+      "Integración de la API de Google Gemini en módulo personalizado de inteligencia artificial",
+      "Mejora de plantillas PDF con DOMPDF y TCPDF para reforzar identidad de marca",
+      "Flujos de trabajo automatizados para correos de seguimiento, cambios de estado y notificaciones"
+    ]
+  },
+  {
+    "id": "frogtech",
+    "role": "Full Stack Developer",
+    "company": "FrogTech Solutions",
+    "location": "Cochabamba, Bolivia",
+    "period": "Jul 2024 – Feb 2025",
+    "current": false,
+    "bullets": [
+      "Módulo Auth0 con gestión de usuarios, roles y registro de actividad en sistema ERP",
+      "Migración de base de datos y agentes multiplataforma para extracción de datos RUAT",
+      "Reportes dinámicos exportables a Excel para análisis de ventas y clientes",
+      "Plantillas JSON configurables por cliente para generación de PDFs personalizados"
+    ]
+  }
+]

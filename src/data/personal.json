@@ -1,0 +1,29 @@
+{
+  "name": "Samuel Araoz",
+  "fullName": "Eber Samuel Araoz Melendrez",
+  "title": "Full Stack Developer",
+  "subtitle": "Odoo Specialist · DevOps · Automatización",
+  "bio": "Soy Ingeniero en Sistemas Informáticos de Cochabamba, Bolivia. Me especializo en Odoo, desarrollo Full Stack y administración de servidores Linux. He trabajado con empresas en Bolivia, Perú, Costa Rica y Argentina, implementando ERPs, automatizaciones y soluciones a medida.",
+  "bio2": "Me apasiona construir sistemas robustos — desde el frontend en React hasta infraestructura VPS, pasando por módulos Odoo personalizados, integración de APIs y flujos automatizados con n8n.",
+  "email": "samuelaraoz789@gmail.com",
+  "phone": "+591 69535444",
+  "whatsapp": "59169535444",
+  "location": "Cochabamba, Bolivia",
+  "linkedin": "https://linkedin.com/in/samuel-araoz",
+  "github": "https://github.com/samuel-araoz",
+  "available": true,
+  "stats": [
+    { "value": "8+",  "label": "Proyectos ERP"   },
+    { "value": "4",   "label": "Países"           },
+    { "value": "3+",  "label": "Años de exp."     },
+    { "value": "50+", "label": "Usuarios prod."   }
+  ],
+  "info": [
+    { "icon": "📍", "label": "Ubicación",    "value": "Cochabamba, Bolivia"                    },
+    { "icon": "🎓", "label": "Formación",    "value": "Ing. Sistemas — Univ. del Valle (2025)" },
+    { "icon": "💼", "label": "Empresa",      "value": "Bizora — Full Stack Dev Odoo"            },
+    { "icon": "🌐", "label": "Especialidad", "value": "Odoo · Full Stack · DevOps"              },
+    { "icon": "✉️", "label": "Email",        "value": "samuelaraoz789@gmail.com"                },
+    { "icon": "📱", "label": "Teléfono",     "value": "+591 69535444"                           }
+  ]
+}

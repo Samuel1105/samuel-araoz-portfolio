@@ -1,0 +1,26 @@
+[
+  {
+    "id": "udemy-react",
+    "name": "React · TypeScript · Next.js · Node",
+    "issuer": "Udemy",
+    "icon": "🎓"
+  },
+  {
+    "id": "codigofacilito-js",
+    "name": "Curso Profesional de JavaScript",
+    "issuer": "Código Facilito",
+    "icon": "🎓"
+  },
+  {
+    "id": "scrum-asfc",
+    "name": "Accredited Scrum Fundamentals (ASFC)",
+    "issuer": "Canvas Credentials · Badgr",
+    "icon": "🏅"
+  },
+  {
+    "id": "cisco-ccna",
+    "name": "CCNA: Switching, Routing & Wireless Essentials",
+    "issuer": "Cisco Networking Academy",
+    "icon": "🌐"
+  }
+]
