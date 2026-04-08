@@ -7,4 +7,4 @@ Trabajo con empresas de Bolivia, Perú, Costa Rica y Argentina construyendo ERPs
 **Stack principal:** React · Node.js · Python · Odoo · PostgreSQL · Docker · Nginx
 
 📬 samuelaraoz789@gmail.com  
-🔗 [Ver portfolio](https://samuel-araoz.vercel.app)
+🔗 [Ver portfolio](https://samuel-araoz-portafolio.netlify.app/)
