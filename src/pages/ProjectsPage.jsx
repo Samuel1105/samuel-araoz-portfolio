@@ -23,7 +23,7 @@ export default function ProjectsPage() {
         <h2 className="syne" style={{ fontSize: 'clamp(30px,4.5vw,52px)', fontWeight: 800, marginTop: 8, marginBottom: 14 }}>
           Lo que he construido
         </h2>
-        <p style={{ color: '#444', fontSize: 15, marginBottom: 36 }}>
+        <p style={{ color: '#adadad', fontSize: 15, marginBottom: 36 }}>
           Implementaciones en producción, proyectos personales y trabajos universitarios.
         </p>
 
@@ -43,8 +43,8 @@ export default function ProjectsPage() {
                 transition: 'all .2s ease',
                 fontWeight: active === cat ? 600 : 400,
                 background:    active === cat ? '#f97316'  : 'transparent',
-                borderColor:   active === cat ? '#f97316'  : '#252525',
-                color:         active === cat ? '#fff'     : '#555',
+                borderColor:   active === cat ? '#f97316'  : '#3a3a3a',
+                color:         active === cat ? '#fff'     : '#b0b0b0',
               }}
             >
               {cat}

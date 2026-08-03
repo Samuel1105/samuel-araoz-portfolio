@@ -26,7 +26,7 @@ export default function ContactPage() {
           <span style={{ color: '#f97316' }}>en mente?</span>
         </h2>
 
-        <p style={{ color: '#555', fontSize: 16, lineHeight: 1.9, marginBottom: 52 }}>
+        <p style={{ color: '#b0b0b0', fontSize: 16, lineHeight: 1.9, marginBottom: 52 }}>
           Estoy disponible para proyectos freelance, consultoría Odoo o colaboración en productos SaaS.
           No dudes en escribirme.
         </p>
@@ -42,26 +42,26 @@ export default function ContactPage() {
         {/* Info strip */}
         <div style={{
           display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(130px, 1fr))',
-          gap: 24, paddingTop: 44, borderTop: '1px solid #141414',
+          gap: 24, paddingTop: 44, borderTop: '1px solid #242424',
         }}>
           {items.map(({ label, value, href }) => (
             <div key={label} style={{ textAlign: 'center' }}>
-              <div style={{ fontSize: 10, color: '#333', letterSpacing: '.14em', textTransform: 'uppercase', marginBottom: 9 }}>
+              <div style={{ fontSize: 10, color: '#8a8a8a', letterSpacing: '.14em', textTransform: 'uppercase', marginBottom: 9 }}>
                 {label}
               </div>
               {href ? (
                 <a
                   href={href}
-                  style={{ color: '#888', fontSize: 13, textDecoration: 'none', transition: 'color .2s', display: 'block' }}
+                  style={{ color: '#b0b0b0', fontSize: 13, textDecoration: 'none', transition: 'color .2s', display: 'block' }}
                   onMouseEnter={e => e.currentTarget.style.color = '#f97316'}
-                  onMouseLeave={e => e.currentTarget.style.color = '#888'}
+                  onMouseLeave={e => e.currentTarget.style.color = '#b0b0b0'}
                   target={href.startsWith('http') ? '_blank' : undefined}
                   rel={href.startsWith('http') ? 'noreferrer' : undefined}
                 >
                   {value}
                 </a>
               ) : (
-                <span style={{ color: '#888', fontSize: 13 }}>{value}</span>
+                <span style={{ color: '#b0b0b0', fontSize: 13 }}>{value}</span>
               )}
             </div>
           ))}

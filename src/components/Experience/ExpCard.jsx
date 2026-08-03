@@ -9,8 +9,8 @@ export default function ExpCard({ exp, index }) {
         style={{
           position: 'absolute', left: -44, top: 10,
           width: 16, height: 16, borderRadius: '50%',
-          background: exp.current ? '#f97316' : '#1e1e1e',
-          border: `2px solid ${exp.current ? '#f97316' : '#333'}`,
+          background: exp.current ? '#f97316' : '#2a2a2a',
+          border: `2px solid ${exp.current ? '#f97316' : '#454545'}`,
         }}
         className={exp.current ? 'pulse-orange' : ''}
       />
@@ -41,11 +41,11 @@ export default function ExpCard({ exp, index }) {
         {/* FECHA — ahora bien visible */}
         <span style={{
           fontSize: 13,
-          color: '#888',              /* antes era #3a3a3a, casi invisible */
+          color: '#a3a3a3',
           fontWeight: 500,
           whiteSpace: 'nowrap',
-          background: '#141414',
-          border: '1px solid #222',
+          background: '#161616',
+          border: '1px solid #2e2e2e',
           borderRadius: 6,
           padding: '4px 12px',
         }}>
@@ -58,7 +58,7 @@ export default function ExpCard({ exp, index }) {
         {exp.bullets.map((bullet, j) => (
           <li key={j} style={{
             display: 'flex', gap: 12, marginBottom: 11,
-            color: '#666', fontSize: 15, lineHeight: 1.8,
+            color: '#b0b0b0', fontSize: 15, lineHeight: 1.8,
           }}>
             <span style={{ color: '#f97316', flexShrink: 0, marginTop: 4, fontSize: 12 }}>›</span>
             {bullet}

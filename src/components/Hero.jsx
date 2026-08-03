@@ -9,10 +9,11 @@ export default function Hero() {
   return (
     <div
       id="hero"
+      className="hero-section"
       style={{
         minHeight: '100vh',
         display: 'flex', flexDirection: 'column', justifyContent: 'center',
-        padding: '140px 64px 100px',
+        padding: '140px 64px 80px',
         position: 'relative', overflow: 'hidden',
         backgroundImage: [
           'linear-gradient(rgba(249,115,22,.018) 1px, transparent 1px)',
@@ -26,6 +27,11 @@ export default function Hero() {
         background:'radial-gradient(circle, rgba(249,115,22,.05) 0%, transparent 60%)', pointerEvents:'none' }} />
       <div style={{ position:'absolute', bottom:'5%', left:'2%', width:500, height:500,
         background:'radial-gradient(circle, rgba(59,130,246,.035) 0%, transparent 60%)', pointerEvents:'none' }} />
+      {/* Transición suave hacia el footer */}
+      <div style={{
+        position: 'absolute', bottom: 0, left: 0, right: 0, height: 140,
+        background: 'linear-gradient(to bottom, transparent, #060606)', pointerEvents: 'none',
+      }} />
 
       <div style={{ maxWidth: 1100, margin: '0 auto', width: '100%' }}>
 
@@ -58,7 +64,7 @@ export default function Hero() {
 
         {/* Tagline */}
         <p className="hero-d" style={{
-          fontSize: 'clamp(16px, 1.8vw, 20px)', color: '#555',
+          fontSize: 'clamp(16px, 1.8vw, 20px)', color: '#b0b0b0',
           maxWidth: 540, lineHeight: 1.85, marginBottom: 52, fontWeight: 300,
         }}>
           Full Stack Developer especializado en{' '}
@@ -80,14 +86,14 @@ export default function Hero() {
         {/* Stats */}
         <div className="hero-e hero-stats" style={{
           display: 'flex', gap: 64, marginTop: 96, flexWrap: 'wrap',
-          paddingTop: 48, borderTop: '1px solid #141414',
+          paddingTop: 48, borderTop: '1px solid #242424',
         }}>
           {stats.map(({ value, label }) => (
             <div key={label}>
               <div className="syne" style={{ fontSize: 42, fontWeight: 800, color: '#f97316', lineHeight: 1 }}>
                 {value}
               </div>
-              <div style={{ fontSize: 12, color: '#444', marginTop: 8, letterSpacing: '.05em' }}>
+              <div style={{ fontSize: 12, color: '#9a9a9a', marginTop: 8, letterSpacing: '.05em' }}>
                 {label}
               </div>
             </div>

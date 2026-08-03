@@ -14,7 +14,11 @@ export default function ProjectCard({ project, index }) {
   }[project.category] || '#f97316'
 
   return (
-    <RevealDiv delay={index * 45} className="project-card" style={{ padding: 26, display: 'flex', flexDirection: 'column' }}>
+    <RevealDiv
+      delay={index * 45}
+      className="project-card"
+      style={{ padding: 26, display: 'flex', flexDirection: 'column', borderTop: `3px solid ${catColor}` }}
+    >
 
       {/* Header */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 12 }}>
@@ -32,7 +36,7 @@ export default function ProjectCard({ project, index }) {
           fontWeight: 500,
           whiteSpace: 'nowrap',
           background: '#1a1a1a',
-          border: '1px solid #282828',
+          border: '1px solid #333',
           borderRadius: 5,
           padding: '3px 10px',
           flexShrink: 0,
@@ -44,18 +48,19 @@ export default function ProjectCard({ project, index }) {
 
       {/* Categoría + Rol */}
       <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 12 }}>
+        <span style={{ width: 5, height: 5, borderRadius: '50%', background: catColor, flexShrink: 0 }} />
         <span style={{
           fontSize: 10, fontWeight: 700, letterSpacing: '.06em',
           color: catColor, textTransform: 'uppercase',
         }}>
           {project.category}
         </span>
-        <span style={{ color: '#2a2a2a', fontSize: 10 }}>·</span>
-        <span style={{ fontSize: 11, color: '#444' }}>{project.role}</span>
+        <span style={{ color: '#3a3a3a', fontSize: 10 }}>·</span>
+        <span style={{ fontSize: 11, color: '#8a8a8a' }}>{project.role}</span>
       </div>
 
       {/* Descripción */}
-      <p style={{ fontSize: 13, color: '#555', lineHeight: 1.8, flex: 1, marginBottom: 18 }}>
+      <p style={{ fontSize: 13, color: '#a3a3a3', lineHeight: 1.8, flex: 1, marginBottom: 18 }}>
         {project.description}
       </p>
 

@@ -15,7 +15,7 @@ export default function ExperiencePage() {
       </RevealDiv>
 
       {/* Timeline */}
-      <div style={{ position: 'relative', paddingLeft: 36, borderLeft: '1px solid #1c1c1c' }}>
+      <div style={{ position: 'relative', paddingLeft: 36, borderLeft: '1px solid #282828' }}>
         {experience.map((exp, i) => (
           <ExpCard key={exp.id} exp={exp} index={i} />
         ))}

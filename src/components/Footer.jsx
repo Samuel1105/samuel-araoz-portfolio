@@ -14,7 +14,7 @@ export default function Footer() {
 
   return (
     <footer style={{
-      borderTop: '1px solid #181818',
+      borderTop: '1px solid #262626',
       padding: '48px 64px 36px',
       background: '#060606',
     }}>
@@ -30,7 +30,7 @@ export default function Footer() {
               <span className="syne" style={{ fontSize: 20, fontWeight: 800, color: '#f97316' }}>.</span>
               <span className="syne" style={{ fontSize: 20, fontWeight: 800, color: '#fff' }}>Araoz</span>
             </Link>
-            <p style={{ fontSize: 13, color: '#666', maxWidth: 260, lineHeight: 1.7 }}>
+            <p style={{ fontSize: 13, color: '#a3a3a3', maxWidth: 260, lineHeight: 1.7 }}>
               Full Stack Developer & Odoo Specialist.<br />
               Cochabamba, Bolivia.
             </p>
@@ -43,14 +43,14 @@ export default function Footer() {
                 key={to}
                 to={to}
                 style={{
-                  color: '#777',
+                  color: '#adadad',
                   fontSize: 13,
                   textDecoration: 'none',
                   transition: 'color .2s',
                   fontFamily: "'Outfit', sans-serif",
                 }}
                 onMouseEnter={e => e.currentTarget.style.color = '#f97316'}
-                onMouseLeave={e => e.currentTarget.style.color = '#777'}
+                onMouseLeave={e => e.currentTarget.style.color = '#adadad'}
               >
                 {label}
               </Link>
@@ -81,13 +81,13 @@ export default function Footer() {
 
         {/* Bottom row */}
         <div style={{
-          paddingTop: 24, borderTop: '1px solid #141414',
+          paddingTop: 24, borderTop: '1px solid #242424',
           display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 12,
         }}>
-          <span style={{ fontSize: 12, color: '#555' }}>
+          <span style={{ fontSize: 12, color: '#9a9a9a' }}>
             © {year} {personal.name} · Todos los derechos reservados
           </span>
-          <span style={{ fontSize: 12, color: '#383838' }}>
+          <span style={{ fontSize: 12, color: '#6b6b6b' }}>
             Hecho con React + Vite · Vercel
           </span>
         </div>

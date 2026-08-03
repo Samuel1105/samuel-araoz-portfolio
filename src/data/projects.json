@@ -1,5 +1,15 @@
 [
   {
+    "id": "bizora-siat-multiversion",
+    "name": "Facturación Electrónica Multiversión (Odoo 17/18/19)",
+    "role": "Full Stack Developer · Bizora",
+    "period": "Abr 2026 – Jun 2026",
+    "flag": "🇧🇴",
+    "category": "ERP / Odoo",
+    "tags": ["FastAPI", "Odoo 17", "Odoo 18", "Odoo 19", "SIAT", "Bolivia"],
+    "description": "Servicio en FastAPI que centraliza la comunicación con el SIAT boliviano para Odoo 17, 18 y 19. Incluye los módulos Odoo de cada versión (facturas de compra/venta, notas de crédito y débito, contingencias) y la sincronización de datos del SIAT entre el servicio y las distintas instancias."
+  },
+  {
     "id": "quilocons",
     "name": "Quilocons S.R.L.",
     "role": "Product Owner · Desarrollador",

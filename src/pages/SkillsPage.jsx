@@ -24,7 +24,7 @@ export default function SkillsPage() {
                 }}>
                   {category}
                 </span>
-                <div style={{ flex: 1, height: 1, background: '#181818' }} />
+                <div style={{ flex: 1, height: 1, background: '#282828' }} />
               </div>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
                 {items.map((item) => (
@@ -37,7 +37,7 @@ export default function SkillsPage() {
       </RevealDiv>
 
       {/* Separador */}
-      <div style={{ height: 1, background: '#141414', margin: '80px 0' }} />
+      <div style={{ height: 1, background: '#242424', margin: '80px 0' }} />
 
       {/* Certificaciones */}
       <RevealDiv>
@@ -54,13 +54,11 @@ export default function SkillsPage() {
           {certifications.map((cert) => (
             <div
               key={cert.id}
+              className="surface-card"
               style={{
                 padding: '24px 26px', background: '#111', borderRadius: 14,
-                border: '1px solid #1c1c1c', display: 'flex', alignItems: 'flex-start', gap: 18,
-                transition: 'border-color .2s ease',
+                border: '1px solid #2a2a2a', display: 'flex', alignItems: 'flex-start', gap: 18,
               }}
-              onMouseEnter={e => e.currentTarget.style.borderColor = '#2a2a2a'}
-              onMouseLeave={e => e.currentTarget.style.borderColor = '#1c1c1c'}
             >
               <div style={{
                 width: 44, height: 44, borderRadius: 12,

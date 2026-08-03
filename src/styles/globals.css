@@ -5,6 +5,18 @@
 html { scroll-behavior: smooth; }
 body { overflow-x: hidden; }
 
+/* ── Selección de texto ────────────────────────── */
+::selection { background: rgba(249,115,22,.28); color: #fff; }
+
+/* ── Foco accesible (teclado) ──────────────────── */
+a, button {
+  outline-offset: 3px;
+}
+a:focus-visible, button:focus-visible {
+  outline: 2px solid #f97316;
+  border-radius: 4px;
+}
+
 /* ── Scrollbar ─────────────────────────────────── */
 ::-webkit-scrollbar { width: 3px; }
 ::-webkit-scrollbar-track { background: #080808; }
@@ -25,7 +37,7 @@ body { overflow-x: hidden; }
 
 /* ── Navbar links ──────────────────────────────── */
 .nav-link {
-  color: #666;
+  color: #a3a3a3;
   font-size: 12px;
   letter-spacing: .1em;
   text-transform: uppercase;
@@ -38,28 +50,29 @@ body { overflow-x: hidden; }
 /* ── Cards de proyecto ─────────────────────────── */
 .project-card {
   background: #111;
-  border: 1px solid #1e1e1e;
+  border: 1px solid #2a2a2a;
   border-radius: 14px;
+  box-shadow: 0 1px 0 rgba(255,255,255,.02) inset, 0 12px 24px rgba(0,0,0,.18);
   transition:
-    transform      .3s ease,
+    transform      .3s cubic-bezier(.22,1,.36,1),
     border-color   .3s ease,
     box-shadow     .3s ease;
 }
 .project-card:hover {
   transform: translateY(-6px);
   border-color: rgba(249,115,22,.5);
-  box-shadow: 0 20px 50px rgba(249,115,22,.07);
+  box-shadow: 0 1px 0 rgba(255,255,255,.02) inset, 0 20px 50px rgba(249,115,22,.09);
 }
 
 /* ── Tags de habilidades ───────────────────────── */
 .skill-tag {
   display: inline-block;
-  background: #141414;
-  border: 1px solid #222;
+  background: #161616;
+  border: 1px solid #2e2e2e;
   border-radius: 6px;
   padding: 5px 13px;
   font-size: 12px;
-  color: #777;
+  color: #b0b0b0;
   cursor: default;
   transition: all .2s ease;
   font-family: 'Outfit', sans-serif;
@@ -72,8 +85,26 @@ body { overflow-x: hidden; }
 }
 
 /* ── Info cards (About) ────────────────────────── */
-.info-card { transition: border-color .2s ease, background .2s ease; }
-.info-card:hover { border-color: #2a2a2a !important; background: #151515 !important; }
+.info-card {
+  box-shadow: 0 1px 0 rgba(255,255,255,.02) inset;
+  transition: border-color .2s ease, background .2s ease, box-shadow .2s ease;
+}
+.info-card:hover {
+  border-color: #2a2a2a !important;
+  background: #151515 !important;
+  box-shadow: 0 1px 0 rgba(255,255,255,.02) inset, 0 8px 20px rgba(0,0,0,.2);
+}
+
+/* ── Cards genéricas (certificaciones, etc.) ──── */
+.surface-card {
+  box-shadow: 0 1px 0 rgba(255,255,255,.02) inset;
+  transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+.surface-card:hover {
+  border-color: #2a2a2a;
+  box-shadow: 0 1px 0 rgba(255,255,255,.02) inset, 0 12px 28px rgba(0,0,0,.22);
+  transform: translateY(-3px);
+}
 
 /* ── Botones ───────────────────────────────────── */
 .btn-primary {
@@ -97,11 +128,15 @@ body { overflow-x: hidden; }
   transform: translateY(-2px);
   box-shadow: 0 10px 28px rgba(249,115,22,.35);
 }
+.btn-primary:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 12px rgba(249,115,22,.3);
+}
 
 .btn-outline {
   background: transparent;
-  color: #bbb;
-  border: 1px solid #2a2a2a;
+  color: #cfcfcf;
+  border: 1px solid #3a3a3a;
   padding: 13px 28px;
   border-radius: 8px;
   font-size: 14px;
@@ -118,6 +153,10 @@ body { overflow-x: hidden; }
   border-color: #f97316;
   color: #f97316;
   transform: translateY(-2px);
+  background: rgba(249,115,22,.05);
+}
+.btn-outline:active {
+  transform: translateY(0);
 }
 
 /* ── Hero entrance ─────────────────────────────── */
@@ -146,9 +185,16 @@ body { overflow-x: hidden; }
 
 /* ── Responsive ────────────────────────────────── */
 @media (max-width: 768px) {
-  .desktop-nav  { display: none !important; }
-  .about-grid   { grid-template-columns: 1fr !important; gap: 40px !important; }
-  .hero-stats   { gap: 32px !important; }
-  .section-wrap { padding: 80px 0 !important; }
-  .section-inner{ padding: 0 24px !important; }
+  .desktop-nav      { display: none !important; }
+  .mobile-nav-toggle{ display: flex !important; }
+  nav               { padding: 18px 24px !important; }
+  .about-grid       { grid-template-columns: 1fr !important; gap: 40px !important; }
+  .hero-stats       { gap: 32px !important; }
+  .hero-section     { padding: 120px 24px 60px !important; }
+  .section-wrap     { padding: 80px 0 !important; }
+  .section-inner    { padding: 0 24px !important; }
+}
+
+@media (min-width: 769px) {
+  .mobile-nav-panel { display: none !important; }
 }
